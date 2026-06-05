@@ -1,6 +1,6 @@
 # ClarSum Privacy Policy
 
-> Public copy lives at <https://dbell-workshop.github.io/clarsum/PRIVACY.html>. This URL is the one filed with App Store Connect. (The `numo` slug in the URL is a legacy artifact from the working name; product identity is **ClarSum**.)
+> Public copy lives at <https://dbell-workshop.github.io/clarsum/PRIVACY.html>. This URL is the one filed with App Store Connect.
 
 ---
 

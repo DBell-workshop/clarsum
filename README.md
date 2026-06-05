@@ -10,11 +10,6 @@
 
 📄 **[Privacy Policy](./PRIVACY.html)** · 📧 **support@linkos.cc**
 
-> 🗒️ **Brand note**: ClarSum was previously developed under the working
-> name "Numo". Some links and identifiers on this site still carry the
-> `numo` slug (e.g. the GitHub Pages URL) for URL stability while the
-> v1.0 rollout is in progress; product and copy reflect the final
-> ClarSum identity.
 
 ---
 
